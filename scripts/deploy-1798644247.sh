@@ -18,7 +18,7 @@ echo step 16 of the deploy
 echo step 17 of the deploy
 echo step 18 of the deploy
 echo step 19 of the deploy
-echo step 20 of the deploy
+echo step twenty of the deploy
 echo step 21 of the deploy
 echo step 22 of the deploy
 echo step 23 of the deploy
