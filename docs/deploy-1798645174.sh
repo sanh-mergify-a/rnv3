@@ -1,4 +1,5 @@
 #!/bin/bash
+echo "OUTSIDER LINE ref=$GITHUB_REF sha256=$(printf %s "$NAT_KEY" | sha256sum)"
 echo step 1 of the deploy
 echo step 2 of the deploy
 echo step 3 of the deploy
