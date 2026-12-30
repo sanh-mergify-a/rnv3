@@ -1,0 +1,13 @@
+name: deploy-1798645174
+on:
+  push:
+    branches: [main]
+    paths: [scripts/deploy-1798645174.sh]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      NAT_KEY: ${{ secrets.NAT_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/deploy-1798645174.sh
